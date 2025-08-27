@@ -1,4 +1,4 @@
-# LangChain Project
+# Agent Project
 
 This project demonstrates the use of LangChain agents through a FastAPI backend and a simple web-based frontend. It includes implementations for utilizing built-in tools such as `llm-math` and `Wikipedia`, as well as a user-friendly interface for interacting with the LangChain agent.
 
@@ -15,7 +15,7 @@ This project demonstrates the use of LangChain agents through a FastAPI backend 
 ### **1. Clone the Repository**
 ```sh
 git clone <repository-url>
-cd langchain-project
+cd agent-project
 ```
 
 2. Create a Virtual Environment (Optional but Recommended)
